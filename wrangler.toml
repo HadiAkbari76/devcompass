@@ -1,0 +1,13 @@
+# تنظیمات Cloudflare Pages برای DevCompass
+# اگر از داشبورد Cloudflare دیپلوی می‌کنی این فایل لازم نیست، ولی برای
+# دیپلوی با Wrangler یا اتصال گیت‌هاب همین تنظیمات خوانده می‌شود.
+name = "devcompass"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-01"
+
+# دیتابیس D1 — بعد از ساخت دیتابیس در داشبورد، database_id را اینجا بگذار
+# (یا از داشبورد: Pages project > Settings > Bindings > D1 با نام DB)
+[[d1_databases]]
+binding = "DB"
+database_name = "devcompass-db"
+database_id = "05b155bc-5602-4bd4-8635-4e473a81c0ef"

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="dark" data-accent="teal" data-font="md" data-motion="on">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DevCompass | قطب‌نمای تعاملی زبان‌های برنامه‌نویسی</title>
+<meta name="description" content="۱۰ زبان برنامه‌نویسی، مقایسه رو در رو، آزمون انتخاب زبان، نقشه راه، داشبورد پیشرفت، آزمایشگاه کد و چالش روز — با حساب کاربری محلی و پوسته تاریک/روشن.">
+<meta name="theme-color" content="#05070f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2048%2048%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2722%27%20fill%3D%27%2305070f%27%2F%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2720.5%27%20fill%3D%27none%27%20stroke%3D%27%235aa9ff%27%20stroke-width%3D%272.6%27%2F%3E%3Cg%20stroke%3D%27%235aa9ff%27%20stroke-width%3D%272.4%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20d%3D%27M24%205v3.5M24%2039.5V43M5%2024h3.5M39.5%2024H43%27%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%27M17.5%2017%2011.5%2024l6%207%27%20fill%3D%27none%27%20stroke%3D%27%232fe3c0%27%20stroke-width%3D%273.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3Cpath%20d%3D%27M30.5%2017l6%207-6%207%27%20fill%3D%27none%27%20stroke%3D%27%23a78bfa%27%20stroke-width%3D%273.4%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3Cpath%20d%3D%27M27.5%2014.5%2020.5%2033.5%27%20stroke%3D%27%23ffb454%27%20stroke-width%3D%273.4%27%20stroke-linecap%3D%27round%27%2F%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%271.8%27%20fill%3D%27%2305070f%27%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/vazirmatn@5.0.16/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/vazirmatn@5.0.16/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/vazirmatn@5.0.16/900.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5.0.20/index.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="sp"><i></i></div>
+<header id="hd"><div class="wrap hin">
+<a href="#home" class="logo"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2fe3c0"/><stop offset=".55" stop-color="#5aa9ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><circle cx="24" cy="24" r="20.5" fill="none" stroke="url(#lg)" stroke-width="2.6"/><g stroke="url(#lg)" stroke-width="2.4" stroke-linecap="round"><path d="M24 5v3.5M24 39.5V43M5 24h3.5M39.5 24H43"/></g><path d="M17.5 17 11.5 24l6 7" fill="none" stroke="#2fe3c0" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M30.5 17l6 7-6 7" fill="none" stroke="#a78bfa" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M27.5 14.5 20.5 33.5" stroke="#ffb454" stroke-width="3.4" stroke-linecap="round"/><circle cx="24" cy="24" r="1.8" fill="#05070f"/></svg><span><b>DevCompass</b><small>قطب‌نمای زبان‌های برنامه‌نویسی</small></span></a>
+<nav id="nav"></nav>
+<div class="hb">
+<button class="ib" id="sndBtn" title="صدای رابط" aria-label="صدای رابط"></button>
+<button id="avBtn" class="guest" title="حساب کاربری" aria-label="حساب کاربری">م</button>
+<button class="ib" id="menuBtn" title="منو (M)" aria-label="منو"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></div></header>
+
+<div id="scrim"></div>
+<aside id="drawer" aria-label="منوی اصلی">
+<div class="dh"><b>منوی DevCompass</b><button class="x" id="drX" aria-label="بستن">✕</button></div>
+<div class="db">
+<div class="pcard" id="prof"></div>
+<div class="dsec"><h4>بخش‌های سایت</h4><div class="dnav" id="dnav"></div></div>
+<div class="dsec"><h4>نمایش و پوسته</h4>
+<div class="drow"><span class="lb">پوسته</span><div class="seg" id="segTheme"><button data-v="dark">تاریک</button><button data-v="light">روشن</button><button data-v="auto">سیستم</button></div></div>
+<div class="drow"><span class="lb">رنگ تأکید</span><div class="sws" id="swAcc"></div></div>
+<div class="drow"><span class="lb">اندازه متن</span><div class="seg" id="segFont"><button data-v="sm">کوچک</button><button data-v="md">متوسط</button><button data-v="lg">بزرگ</button></div></div>
+</div>
+<div class="dsec"><h4>ترجیحات</h4>
+<div class="drow"><span class="lb">صدای رابط</span><button class="sw" id="swSnd" aria-label="صدا"><i></i></button></div>
+<div class="drow"><span class="lb">انیمیشن‌ها</span><button class="sw" id="swMot" aria-label="انیمیشن"><i></i></button></div>
+</div>
+<div class="dsec"><h4>داده‌های من</h4>
+<div class="dbtns"><button class="btn sm" id="expBtn">خروجی JSON</button><button class="btn sm" id="impBtn">بارگذاری</button><button class="btn sm dgr" id="wipeBtn">پاک‌سازی</button><input type="file" id="impFile" accept="application/json" class="hide"></div>
+<div class="drow" style="font-size:11.2px;color:var(--di)">آنلاین پیشرفت روی سرور ذخیره می‌شود؛ آفلاین در همین مرورگر.</div>
+</div>
+</div>
+<div class="df"><span>نسخه ۳.۰</span><span class="mo">devcompass.loc.cc</span></div>
+</aside>
+
+<main>
+<section id="home" class="hero"><div class="wrap hg">
+<div>
+<h1 class="ht rv">همه‌چیز برای <span class="gt">انتخاب درست</span><br>یک زبان برنامه‌نویسی</h1>
+<p class="hsub rv">۱۰ زبان کلیدی، مقایسه رو در رو، آزمون انتخاب، نقشه راه گام‌به‌گام، داشبورد پیشرفت، آزمایشگاه کد و چالش روز — همه در یک صفحه.</p>
+<div class="hcta rv"><a href="#quiz" class="btn pri">پیدا کردن زبان مناسب من</a><a href="#languages" class="btn">مرور ۱۰ زبان</a><button class="btn gho" id="heroMenu">منو و تنظیمات</button></div>
+<div class="hstats rv">
+<div class="hstat"><b data-count="10">۰</b><span>زبان بررسی‌شده</span></div>
+<div class="hstat"><b data-count="5">۰</b><span>نقشه راه تخصصی</span></div>
+<div class="hstat"><b data-count="5">۰</b><span>مسیر شغلی</span></div>
+<div class="hstat"><b data-count="4">۰</b><span>چالش کدنویسی</span></div>
+</div></div>
+<div class="rv">
+<div class="stage"><canvas id="orbit"></canvas><div class="hint">۳۶۰° بکشید تا بچرخد · روی هر گره بزنید</div></div>
+<div class="ninfo"><div class="dot" id="niD" style="background:#4B8BBE">Py</div><div class="tx"><b id="niN">پایتون</b><span id="niT">ساده‌ترین راه ورود به برنامه‌نویسی</span></div><button class="btn sm" id="niO">شناسنامه</button><button class="btn sm pri" id="niC">مقایسه</button></div>
+<div class="cx">
+<div class="ctl"><label>سرعت</label><input type="range" id="cxSpd" min="0" max="100" value="34"><b id="cxSpdV">۳۴</b></div>
+<div class="ctl"><label>درخشش</label><input type="range" id="cxGlw" min="0" max="100" value="60"><b id="cxGlwV">۶۰</b></div>
+<div class="ctl"><label>اندازه</label><input type="range" id="cxSiz" min="60" max="160" value="100"><b id="cxSizV">۱۰۰</b></div>
+<div class="ctl"><label>شیب مدار</label><input type="range" id="cxTlt" min="8" max="70" value="26"><b id="cxTltV">۲۶</b></div>
+<div class="wide">
+<button class="tgl on" id="cxRng">مدارها</button><button class="tgl on" id="cxLbl">برچسب‌ها</button>
+<button class="btn xs" id="cxRnd">تصادفی</button><button class="btn xs gho" id="cxRst">بازنشانی</button>
+<span class="di" style="font-size:10.6px;margin-inline-start:auto">تنظیمات زنده قطب‌نما</span>
+</div></div>
+</div></div></section>
+
+<div class="mq"><div class="mqt" id="mqt"></div></div>
+
+<section id="languages"><div class="wrap">
+<div class="sh rv"><span class="eb"><i></i>زبان‌ها در یک نگاه</span><h2 class="st">۱۰ زبان، <span class="gt">شناسنامه کامل</span></h2><p>جستجو و فیلتر کنید؛ روی هر کارت بزنید تا معرفی، نمونه کد، قوت و ضعف، بازار کار و مسیر یادگیری باز شود.</p></div>
+<div class="tb rv"><div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input type="search" id="lq" placeholder="نام زبان… مثلاً پایتون یا Rust"></div>
+<select class="sel" id="ls"><option value="market">مرتب‌سازی: بازار کار</option><option value="ease">آسانی یادگیری</option><option value="perf">سرعت اجرا</option><option value="comm">بزرگی جامعه</option><option value="name">نام (الفبا)</option></select>
+<button class="btn sm" id="lsv">نشان‌شده‌ها <b id="lsvc" class="mo">۰</b></button></div>
+<div class="chips rv" id="lch"></div><div class="lgrid" id="lgr"></div>
+</div></section>
+
+<section id="compare"><div class="wrap">
+<div class="sh c rv"><span class="eb"><i></i>مقایسه رو در رو</span><h2 class="st">دو زبان را <span class="gt">کنار هم</span> بگذارید</h2><p>شش معیار کلیدی با نمودار راداری و میله‌ای مقایسه می‌شود و در پایان یک جمع‌بندی عملی می‌گیرید.</p></div>
+<div class="cmp-pick rv">
+<div class="pick"><div class="lbl" id="c1d" style="background:#4B8BBE">Py</div><div style="flex:1"><small>زبان اول</small><select id="c1"></select></div></div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:8px"><div class="vs">VS</div><button class="btn xs" id="csw">جابه‌جایی</button></div>
+<div class="pick"><div class="lbl" id="c2d" style="background:#F7DF1E">JS</div><div style="flex:1"><small>زبان دوم</small><select id="c2"></select></div></div>
+</div>
+<div class="cmp-body"><div class="card radar-box rv"><svg id="radar" viewBox="-160 -160 320 320"></svg></div><div class="rv"><div class="cmp-rows" id="crows"></div><div class="verdict" id="verd"></div></div></div>
+</div></section>
+
+<section id="quiz"><div class="wrap">
+<div class="sh c rv"><span class="eb"><i></i>آزمون انتخاب</span><h2 class="st">کدام زبان <span class="gt">برای من</span> مناسب است؟</h2><p>پنج پرسش کوتاه؛ پاسخ‌ها فقط در مرورگر خودتان می‌ماند.</p></div>
+<div class="quiz-box rv"><div class="qprog"><i id="qbar"></i></div><div class="card qcard" id="qcard"></div></div>
+</div></section>
+
+<section id="roadmap"><div class="wrap">
+<div class="sh rv"><span class="eb"><i></i>نقشه راه یادگیری</span><h2 class="st">مسیرت را انتخاب کن و <span class="gt">قدم‌به‌قدم</span> جلو برو</h2><p>پنج مسیر تخصصی با مرحله‌های مشخص و برآورد زمان. پیشرفت در حساب شما ذخیره می‌شود.</p></div>
+<div class="tabs rv" id="rtabs"></div>
+<div class="rm-head rv"><div class="ring"><svg viewBox="0 0 100 100"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2fe3c0"/><stop offset="1" stop-color="#5aa9ff"/></linearGradient></defs><circle class="bgc" cx="50" cy="50" r="42"/><circle class="fgc" id="rfg" cx="50" cy="50" r="42" stroke-dasharray="263.9" stroke-dashoffset="263.9"/></svg><b id="rtx">۰٪</b></div>
+<div class="info"><h3 id="rti">—</h3><p id="rde">—</p></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn sm" id="rall">علامت همه</button><button class="btn sm gho" id="rnon">پاک کردن مسیر</button></div></div>
+<div class="stages" id="stages"></div>
+</div></section>
+
+<section id="dashboard"><div class="wrap">
+<div class="sh rv"><span class="eb"><i></i>داشبورد شخصی</span><h2 class="st">قدم‌های کوچک، <span class="gt">پیشرفت واقعی</span></h2><p>هدف هفتگی بگذار، جلسه ثبت کن، با پومودورو تمرکز کن و نمودار ۱۴ روز را ببین.</p></div>
+<div class="dgrid rv">
+<div class="dstat"><div class="ic" style="background:color-mix(in srgb,var(--ok) 14%,transparent);color:var(--ok)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg></div><b id="d1">۰</b><span>مرحله تکمیل‌شده</span><em class="sub" id="d1s"></em></div>
+<div class="dstat"><div class="ic" style="background:color-mix(in srgb,var(--warn) 14%,transparent);color:var(--warn)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M13 2 3 14h8l-1 8 10-12h-8z"/></svg></div><b id="d2">۰</b><span>روز پیاپی مطالعه</span><em class="sub" id="d2s"></em></div>
+<div class="dstat"><div class="ic" style="background:color-mix(in srgb,var(--info) 14%,transparent);color:var(--info)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><b id="d3">۰</b><span>دقیقه مطالعه (۱۴ روز)</span><em class="sub" id="d3s"></em></div>
+<div class="dstat"><div class="ic" style="background:color-mix(in srgb,var(--a3) 14%,transparent);color:var(--a3)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2 4 6v6c0 5 3.5 8.5 8 10 4.5-1.5 8-5 8-10V6z"/></svg></div><b id="d4">۱</b><span>سطح شما</span><em class="sub" id="d4s"></em></div>
+</div>
+<div class="lvbar rv"><i id="lvb" style="width:0"></i></div>
+<div class="dcols">
+<div style="display:flex;flex-direction:column;gap:15px">
+<div class="panel rv"><h3>فعالیت ۱۴ روز اخیر</h3><p class="pd">دقایق مطالعه ثبت‌شده در هر روز</p><div class="chart" id="chart"></div></div>
+<div class="panel rv"><h3>هدف هفتگی</h3><p class="pd">تعداد جلسه‌های این هفته</p><div class="goal-row"><input type="range" id="goal" min="1" max="14" value="5"><b id="goalv">۵</b></div><div class="sess" id="sess"></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:13px"><button class="btn sm pri" id="addS">+ ثبت یک جلسه مطالعه</button><button class="btn sm" id="newW">شروع هفته جدید</button></div></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:15px">
+<div class="panel rv"><h3>تایمر تمرکز (پومودورو)</h3><p class="pd">۲۵ دقیقه تمرکز، ۵ دقیقه استراحت</p><div class="pomo"><div class="tm" id="ptm">25:00</div><div class="lb" id="plb">آماده شروع</div><div class="pb"><button class="btn sm pri" id="pgo">شروع</button><button class="btn sm" id="prs">بازنشانی</button><button class="btn sm gho" id="pmd">حالت: تمرکز</button></div></div></div>
+<div class="tipbox rv"><h4>✦ یادآوری امروز</h4><p>فقط ۲۵ دقیقه وقت بگذار: یک مفهوم کوچک یاد بگیر، یک مثال اجرا کن و پیشرفتت را ثبت کن. استمرار از مطالعه‌های طولانی و پراکنده مؤثرتر است.</p><div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap"><a href="#challenge" class="btn sm amb">چالش روز</a><a href="#playground" class="btn sm">آزمایشگاه کد</a></div></div>
+</div></div>
+<div class="note rv">اطلاعات فقط در حافظه مرورگر همین دستگاه ذخیره می‌شود. با ساخت حساب، پیشرفت هر کاربر جدا نگه داشته می‌شود؛ برای انتقال به دستگاه دیگر از «خروجی JSON» در منو استفاده کنید.</div>
+</div></section>
+
+<section id="careers"><div class="wrap">
+<div class="sh rv"><span class="eb"><i></i>مسیرهای شغلی</span><h2 class="st">از <span class="gt">شغلی که می‌خواهی</span> شروع کن، نه از زبان</h2><p>هر مسیر شامل مهارت‌ها، زبان پیشنهادی، تقاضا و برآورد حقوق است.</p></div>
+<div class="cgrid" id="cgr"></div>
+<div class="note rv">این مسیرها راهنمای شروع‌اند، نه تضمین استخدام. ارقام حقوق تقریبی و بسته به شهر، شرکت و سطح مهارت متغیر است.</div>
+</div></section>
+
+<section id="playground"><div class="wrap">
+<div class="sh rv"><span class="eb"><i></i>آزمایشگاه کد</span><h2 class="st">همین‌جا <span class="gt">کد بزن</span> و نتیجه را ببین</h2><p>HTML + CSS + JavaScript با پیش‌نمایش زنده، کنسول، دانلود خروجی و نمونه‌های آماده.</p></div>
+<div class="exl rv" id="exl"></div>
+<div class="pg">
+<div class="editor rv"><div class="ebar"><div class="dots"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i></div>
+<button class="etab on" data-l="html">index.html</button><button class="etab" data-l="css">style.css</button><button class="etab" data-l="js">script.js</button>
+<div class="sp"><button class="btn xs" id="pgDl">دانلود</button></div></div>
+<textarea class="code" id="pgCode" spellcheck="false"></textarea>
+<div class="pgl"><span>خط: <b id="pgL">۰</b></span><span>کاراکتر: <b id="pgC">۰</b></span><span>ذخیره خودکار: <b style="color:var(--a1)">فعال</b></span></div></div>
+<div class="preview rv"><div class="ebar"><div class="dots"><i style="background:#2fe3c0"></i><i style="background:#5aa9ff"></i><i style="background:#a78bfa"></i></div><span style="font-size:12px;font-weight:700">پیش‌نمایش خروجی</span>
+<div class="sp"><button class="btn xs pri" id="pgRun">▶ اجرا</button><button class="btn xs" id="pgRs">بازگردانی</button></div></div>
+<iframe id="frame" title="پیش‌نمایش" sandbox="allow-scripts allow-modals"></iframe>
+<div class="pgl" id="pgLog"><span style="color:var(--di)">کنسول: پیامی نیست — از console.log() استفاده کنید.</span></div></div>
+</div>
+<div class="note rv">کد فقط در قاب محدود داخل همین مرورگر اجرا می‌شود؛ از وارد کردن کد ناشناس یا اطلاعات محرمانه خودداری کنید.</div>
+</div></section>
+
+<section id="challenge"><div class="wrap">
+<div class="sh rv"><span class="eb"><i></i>چالش روز</span><h2 class="st">یک تمرین کوتاه، <span class="gt">هر روز</span></h2><p>پاسخ را بنویسید و نتیجه تست‌ها را ببینید. چالش بر اساس تاریخ انتخاب می‌شود.</p></div>
+<div class="chg">
+<div class="card rv"><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:13px"><span class="badge b">JavaScript</span><span class="badge a" id="chD">مقدماتی</span><span class="badge" id="chS" style="color:var(--di)">در انتظار شروع</span><button class="btn xs gho" id="chN" style="margin-inline-start:auto">چالش بعدی ←</button></div>
+<h3 style="font-size:17px;font-weight:800;margin-bottom:8px" id="chT">—</h3><p class="mu" style="font-size:13.1px;line-height:2;margin-bottom:13px" id="chDe">—</p>
+<div class="cb" id="chEx"></div>
+<div class="cb" style="padding:0;overflow:hidden"><div style="padding:8px 14px;border-bottom:1px solid rgba(255,255,255,.08);font-size:11px;color:#6b8299">پاسخ خود را اینجا بنویسید</div><textarea id="chC" spellcheck="false" style="padding:12px 14px"></textarea></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn sm pri" id="chR">بررسی پاسخ</button><button class="btn sm" id="chH">راهنمایی</button><button class="btn sm gho" id="chSo">پاسخ نمونه</button><button class="btn sm gho" id="chRs">بازنشانی</button></div>
+<div class="tests" id="chTe"></div></div>
+<div style="display:flex;flex-direction:column;gap:15px">
+<div class="panel rv"><h3>راهنمایی</h3><p class="pd" id="chHi" style="margin-bottom:0">دکمه «راهنمایی» را بزنید.</p></div>
+<div class="panel rv"><h3>پاسخ نمونه</h3><div class="cb" id="chSb" style="margin:0;display:none"></div><p class="pd" id="chSt" style="margin:0">ابتدا تلاش خودت را بنویس؛ سپس در صورت نیاز پاسخ نمونه را ببین.</p></div>
+<div class="panel rv"><h3>بانک چالش‌ها</h3><div class="chips" id="chL" style="margin:0"></div></div>
+</div></div>
+</div></section>
+
+<section id="resources"><div class="wrap">
+<div class="sh rv"><span class="eb"><i></i>جزوه‌ها و منابع</span><h2 class="st">منابع <span class="gt">آزاد و معتبر</span></h2><p>گلچینی از مرجع‌های رسمی و دوره‌های رایگان برای شروع هر مسیر.</p></div>
+<div class="rgrid" id="rgr"></div>
+</div></section>
+
+<section id="help"><div class="wrap">
+<div class="sh c rv"><span class="eb"><i></i>راهنما</span><h2 class="st">پرسش‌های <span class="gt">پرتکرار</span></h2></div>
+<div class="faq rv" id="faq"></div>
+<div class="panel rv" style="max-width:820px;margin:20px auto 0"><h3>میان‌برهای صفحه‌کلید</h3>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px;margin-top:12px">
+<div class="sday"><b style="margin:0" class="mo">M</b><span style="margin-inline-start:auto">باز/بسته کردن منو</span></div>
+<div class="sday"><b style="margin:0" class="mo">T</b><span style="margin-inline-start:auto">تاریک / روشن</span></div>
+<div class="sday"><b style="margin:0" class="mo">/</b><span style="margin-inline-start:auto">جستجوی زبان‌ها</span></div>
+<div class="sday"><b style="margin:0" class="mo">Ctrl+Enter</b><span style="margin-inline-start:auto">اجرای آزمایشگاه</span></div>
+<div class="sday"><b style="margin:0" class="mo">Esc</b><span style="margin-inline-start:auto">بستن پنجره‌ها</span></div>
+<div class="sday"><b style="margin:0" class="mo">G</b><span style="margin-inline-start:auto">بالای صفحه</span></div>
+</div></div>
+</div></section>
+
+<div class="cta"><div class="wrap"><div class="cta-in rv"><h2>آماده‌ای مسیر یادگیری‌ات را <span class="gt">شروع کنی</span>؟</h2><p>زبان مناسب را پیدا کن، نقشه راه را باز کن و اولین قدم را همین امروز علامت بزن.</p>
+<div class="row"><a href="#roadmap" class="btn pri">رفتن به نقشه راه</a><a href="#compare" class="btn">مقایسه دو زبان</a><a href="#quiz" class="btn gho">آزمون انتخاب زبان</a></div></div></div></div>
+</main>
+
+<footer><div class="wrap"><div class="fgrid">
+<div><div class="logo" style="margin-bottom:11px"><svg viewBox="0 0 48 48"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2fe3c0"/><stop offset=".55" stop-color="#5aa9ff"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><circle cx="24" cy="24" r="20.5" fill="none" stroke="url(#lg2)" stroke-width="2.6"/><g stroke="url(#lg2)" stroke-width="2.4" stroke-linecap="round"><path d="M24 5v3.5M24 39.5V43M5 24h3.5M39.5 24H43"/></g><path d="M17.5 17 11.5 24l6 7" fill="none" stroke="#2fe3c0" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M30.5 17l6 7-6 7" fill="none" stroke="#a78bfa" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M27.5 14.5 20.5 33.5" stroke="#ffb454" stroke-width="3.4" stroke-linecap="round"/><circle cx="24" cy="24" r="1.8" fill="#05070f"/></svg><span><b>DevCompass</b><small>devcompass.loc.cc</small></span></div>
+<p style="font-size:12.6px;color:var(--mu);line-height:2;max-width:38ch">قطب‌نمای تعاملی زبان‌های برنامه‌نویسی؛ شناخت، مقایسه و برنامه یادگیری در یک سایت. رایگان و کاملاً در مرورگر شما.</p></div>
+<div><h5>بخش‌ها</h5><ul><li><a href="#languages">زبان‌ها</a></li><li><a href="#compare">مقایسه</a></li><li><a href="#quiz">کدام زبان؟</a></li><li><a href="#roadmap">نقشه راه</a></li><li><a href="#dashboard">داشبورد</a></li></ul></div>
+<div><h5>تمرین</h5><ul><li><a href="#playground">آزمایشگاه کد</a></li><li><a href="#challenge">چالش روز</a></li><li><a href="#careers">مسیرهای شغلی</a></li><li><a href="#resources">منابع</a></li></ul></div>
+<div><h5>حساب و تنظیمات</h5><ul><li><a href="#" id="fAcc">حساب کاربری</a></li><li><a href="#" id="fMenu">منو و پوسته</a></li><li><a href="#" id="fExp">پشتیبان‌گیری داده‌ها</a></li><li><a href="#help">راهنما</a></li></ul></div>
+</div><div class="fbot"><span>امتیازها تقریبی‌اند؛ برای تصمیم نهایی به مستندات رسمی مراجعه کنید.</span></div></div></footer>
+
+<div id="ov"><div class="mdl" id="ovb"></div></div>
+<div id="toasts"></div>
+<button id="top" aria-label="بالا"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 19V5m0 0-7 7m7-7 7 7"/></svg></button>
+<script src="js/data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
